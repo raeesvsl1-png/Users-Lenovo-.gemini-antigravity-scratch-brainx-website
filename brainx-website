@@ -1,0 +1,26 @@
+        <div class="form-group">
+          <label>Target Channels Needed</label>
+          <div class="channels-checkbox-grid">
+            <label class="checkbox-label"><input type="checkbox" name="channels" value="X" checked> X (Twitter)</label>
+            <label class="checkbox-label"><input type="checkbox" name="channels" value="LinkedIn" checked> LinkedIn</label>
+            <label class="checkbox-label"><input type="checkbox" name="channels" value="Reddit" checked> Reddit</label>
+            <label class="checkbox-label"><input type="checkbox" name="channels" value="SEO" checked> SEO</label>
+            <label class="checkbox-label"><input type="checkbox" name="channels" value="GEO" checked> GEO</label>
+            <label class="checkbox-label"><input type="checkbox" name="channels" value="Influencers"> Influencers</label>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary btn-large btn-full">
+          &gt; Submit Application
+        </button>
+      </form>
+      <div class="form-success-msg" id="form-success-msg" hidden>
+        <div class="success-icon">✓</div>
+        <h4>Application Received!</h4>
+        <p>Your AI CMO environment is being provisioned. We will reach out to your email shortly with Slack/Telegram setup instructions.</p>
+        <button type="button" class="btn-primary" id="btn-close-success">Done</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
